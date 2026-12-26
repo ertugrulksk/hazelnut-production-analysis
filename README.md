@@ -63,7 +63,19 @@ The dataset was checked for:
 - The dataset covers 15 provinces over 10 years.
 - Annual production totals and province-level differences were examined.
 - Production rankings were calculated to identify leading provinces.
+## Visualizations
 
+### Main Dashboard
+![Hazelnut Production Dashboard](Images/dashboard.png)
+
+### Annual Production (2014–2023)
+![Annual Hazelnut Production](Images/annual_production_2014_2023.png)
+
+### Province Production Analysis
+![Province Production Analysis](Images/province_production_analysis.png)
+
+### Yearly and Province Production Analysis
+![Yearly and Province Production Analysis](Images/yearly_and_province_production_analysis.png)
 ## Repository Structure
 
 ```text
