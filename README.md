@@ -78,6 +78,8 @@ The dataset was checked for:
 ![Yearly and Province Production Analysis](Images/yearly_and_province_production_analysis.png)
 ## Repository Structure
 
+## Repository Structure
+
 ```text
 hazelnut-production-analysis/
 │
@@ -92,6 +94,12 @@ hazelnut-production-analysis/
 │   ├── 04_Production_Leaders.sql
 │   ├── 05_Window_Functions.sql
 │   └── 06_Advanced_Analysis.sql
+│
+├── Images/
+│   ├── dashboard.png
+│   ├── annual_production_2014_2023.png
+│   ├── province_production_analysis.png
+│   └── yearly_and_province_production_analysis.png
 │
 └── README.md
 ```
